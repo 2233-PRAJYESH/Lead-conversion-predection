@@ -65,3 +65,4 @@ print(f'Model Accuracy: {accuracy:.2%}')
 
 # Display Sample Predictions
 print(df[['lead_id', 'converted', 'predicted_conversion']].head(10))
+
